@@ -1,0 +1,10 @@
+ipykernel
+librosa
+matplotlib
+numpy
+pandas
+scikit-learn
+scipy
+streamlit
+tensorflow
+tensorflow_hub
