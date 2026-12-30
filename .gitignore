@@ -12,3 +12,5 @@ __pycache__/
 dist/
 build/
 setup_projeto.log
+datasets/
+checkpoints/
